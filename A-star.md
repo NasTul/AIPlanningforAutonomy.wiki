@@ -11,3 +11,5 @@ In our strategy, the A* search algorithm is used to find the path to the boundar
 And the maze distance of the game itself does not take into account whether there are ghosts inside. We use the A* search algorithm instead of the maze distance to calculate the distance to the target. If an enemy's ghost exists in the expected path (as the figure below), the distance of this path will be recalculated by plus a larger value.
 
 ![](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/b92e791b90674d2a229799bb92384d1.png)
+
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/experiments)
