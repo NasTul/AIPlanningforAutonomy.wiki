@@ -47,4 +47,4 @@ Student Number:964046
 
 
 
-[Next Page ](/design_choices)
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/design_choices)
