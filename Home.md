@@ -10,7 +10,7 @@ https://youtu.be/kLZm4CvVuqA
 
 - [1. Home and Introduction](https://github.com/NasTul/AIPlanningforAutonomy/wiki)
 - [2. Design Choices (Offense/Defense)](https://github.com/NasTul/AIPlanningforAutonomy/wiki/design_choices)
-    - [2.1 Approach approximate Q-learning](https://github.com/NasTul/AIPlanningforAutonomy/wiki/approximate Q-learning)
+    - [2.1 Approach approximate Q-learning](https://github.com/NasTul/AIPlanningforAutonomy/wiki/approximate-Q-learning)
     - [2.2 Approach A*](https://github.com/NasTul/AIPlanningforAutonomy/wiki/A-star)
 - [3. Approach Evolution and Experiments](https://github.com/NasTul/AIPlanningforAutonomy/wiki/experiments)
 - [4. Conclusions and Improvements](https://github.com/NasTul/AIPlanningforAutonomy/wiki/conclusion and future improvements)
