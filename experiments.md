@@ -60,4 +60,4 @@ to train our agent. like follow figure.
 
 We used Approximate Q Learning to fine-tune the weights at each step of the Agent execution. We found that incorrect rewards or initial weights would make the trained agent more and more stupid. Like follow figure, Our agents will follow the enemy's ghosts
 ![followenmy](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/followenmy.gif)
-[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/conclusion and future improvements)
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/conclusion-and-future-improvements)
