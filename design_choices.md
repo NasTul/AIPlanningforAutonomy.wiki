@@ -4,7 +4,7 @@ At first, we used A * to search the offensive and defensive path, while used app
 # Offensive Agent
 In the beginning, we use A* to search the path to the middle line, the target of our offensive agents are the top and bottom of the middle line separately.
 
-![AiTodiffborder](uploads/cda67459da7b374105f6f5776eaea955/AiTodiffborder.gif)
+![AiTodiffborder](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/AiTodiffborder.gif)
 
 When the Pacman achieve to the midline, the next action depends on the position of the enemy's ghost. If the Pacman does not detect an enemy's ghost, then it will pass the midline directly. If there is an enemy's ghost nearby (in 5 squares), the Pacman will choose another port to enter the blue area to avoid the ghost. In this case, the Pacman will select the closest port using A* unless it does not detect an enemy's ghost.<br>
 
@@ -22,7 +22,7 @@ In particular, a ghost in a scared state will avoid meeting the enemy's Pacman, 
 
 Both of our agents implement defensive strategy after 1100 moves if they in the red area at that time.<br>
 
-![AiToturedef](uploads/b7bc5f17d3809a95fcaf705adf6e9fc2/AiToturedef.gif)
+![AiToturedef](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/AiToturedef.gif)
 
 
 
