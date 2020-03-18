@@ -15,7 +15,7 @@ https://youtu.be/kLZm4CvVuqA
 - [3. Approach Evolution and Experiments](/experiments)
 - [4. Conclusions and Improvements](/conclusion and future improvements)
 
-[Next Page ](/design_choices)
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/design_choices)
 
 # Introduction
 The aim of this project is to design Pacman Agents for the competitions to capture as much food as possible and get high scores. The agents should be able to control offensive Pacman and defensive ghosts in a random map. The map is divided into a red area and a blue area, while the size of the red area is equal to the blue one. The agents are designed to eat as much blue food as possible on the blue area (enemy area) and prevent the enemy's Pacman from eating red food on the red area (our area). The team would not get more score until their Pacman returns to their own area with food. In particular, there are randomly distributed capsules in each area of the map. Once a Pacman eats a capsule, the ghosts in the opponent's team will be "scared" for the next 40 steps, or until they are eaten and reborn. When a Pacman collides with a "scared" ghost, the Pacman will be unaffected while the ghost will reborn in its starting position and end its "scared" state. The condition for winning is that the team eats all the food in the enemy area within the specified time or get higher scores at the end of the specified time.
