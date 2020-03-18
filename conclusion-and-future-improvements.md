@@ -26,4 +26,4 @@ In short, we have deeply studied two AI algorithms, and have a good understandin
 
 
 
-[Return Home](/Home)
+[Return Home](https://github.com/NasTul/AIPlanningforAutonomy/wiki)
