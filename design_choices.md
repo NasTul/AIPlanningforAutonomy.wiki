@@ -29,4 +29,4 @@ Both of our agents implement defensive strategy after 1100 moves if they in the 
 
 
 
-[Next Page ](/approximate Q-learning)
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/approximate Q-learning)
