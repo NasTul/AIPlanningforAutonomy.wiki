@@ -1,0 +1,16 @@
+# Approximate Q Learning
+
+(We implemented this technique in file approximateQAgent.py, and not use it in the final competition)
+Reinforcement learning is most applicable in domains where simulated data is readily available. That is, in the Pacman contest, reinforce learning is suitable. Unlike supervised learning where feedback provided to the agent is the correct set of actions for performing a task, reinforcement learning uses rewards and punishment as signals for positive and negative behaviour. As compared to unsupervised learning, reinforcement learning is different in terms of goals. While the goal in unsupervised learning is to find similarities and differences between data points, in reinforcement learning the goal is to find a suitable action model that would maximize the total cumulative reward of the agent.  <br>
+
+Approximate Q-learning is one of Reinforcement Learning algorithms. This algorithm computes a linear combination of features and feature weights on the basis of Q-learning. We use approximate Q learning to adjust the feature weight of the offensive agent. The continuous simulation competitions make the weight tend to be optimal. Q-learning will directly define a value of weight, while approximate Q-learning updates the value of weight. Approximate Q-learning contains some key elements, which consists of environment, state, reward, policy and value. Environment refers to the physical world in which the agent operates. State means the current situation of the agent. Reward is the feedback from the environment. The method to map the agent’s state to actions called policy. Value means future reward that an agent would receive by taking an action in a particular state. In this code, if food is in the corner and there are enemies around food, reward will minus one; if Pacman eat food or power capsules, the reward will plus one; if there is no food, reward will minus one. For the next state, if the Pacman get the score, reward will plus one; otherwise, reward will minus one. The system will calculate Q value and update weight. The relevant formula is shown in Figure 1 and figure 2.<br>![微信图片_20191012153613](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/微信图片_20191012153613.jpg) <br>Figure１<br>![微信图片_20191012153630](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/微信图片_20191012153630.jpg)<br>Figure２<br>
+
+
+The process of update Q value is shown in the following figure, We select the action of the maximum Q value and bring its weight into the formula shown in figure 1, figure 2, to update it.
+![0728fbf9900ec0610512c6d986b8127](https://raw.githubusercontent.com/NasTul/MarkdownPhotos/master/0728fbf9900ec0610512c6d986b8127.png)
+
+In the actual strategy, we find that casually setting weights and learning can not make the algorithm learn very well, too high initial weight will make each change particularly large, resulting in the occurrence of collapse. In addition, whether the algorithm can learn well through each game also depends on whether the reward can be set correctly. Wrong settings can make the results worse and worse
+
+
+
+[Next Page ](https://github.com/NasTul/AIPlanningforAutonomy/wiki/A-star)
